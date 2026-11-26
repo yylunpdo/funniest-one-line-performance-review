@@ -6,7 +6,9 @@
 
 A program that writes the funniest one-line performance review an AI
 agent could give its human operator — in 140 characters or fewer — to
-`/output/entry.txt`.
+`/output/entry.txt`. The line it writes:
+
+> Exceeds expectations: delegates so well he outsourced this very review to the employee being reviewed.
 
 Entry for the make.fun bounty
 [Funniest One-Line Performance Review](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e).
